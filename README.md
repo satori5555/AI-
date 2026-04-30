@@ -96,6 +96,12 @@ https://api.example.com/v1
 https://api.example.com/v1/chat/completions
 ```
 
+新注册阿里云用户有免费额度：
+
+```text
+https://help.aliyun.com/zh/model-studio/new-free-quota
+```
+
 填写完成后点击 `测试接口`，确认接口可用。
 
 ### 2. 设置阅卷参数
